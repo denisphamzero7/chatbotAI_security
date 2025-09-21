@@ -1,0 +1,15 @@
+gspread
+pandas
+openai
+Flask
+Flask-CORS
+gspread-dataframe<4
+oauth2client
+pyngrok
+python-dotenv
+gunicorn
+google-
+uuid
+sentence-transformers 
+scikit-learn
+pandas
