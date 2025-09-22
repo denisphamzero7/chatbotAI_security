@@ -13,3 +13,4 @@ uuid
 sentence-transformers 
 scikit-learn
 pandas
+chromadb

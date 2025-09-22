@@ -1,5 +1,4 @@
 # /chatbotAI/app/__init__.py
-import os
 from flask import Flask
 from config import Config
 from flask_cors import CORS
@@ -12,7 +11,7 @@ def create_app(config_class=Config):
     app = Flask(__name__)
     CORS(app, origins="*")
     app.config.from_object(config_class)
-    app.secret_key = os.urandom(24)
+
     with app.app_context():
         # Import các service cần thiết
         from .services import google_sheets_service as gs
